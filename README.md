@@ -19,10 +19,6 @@ My current portfolio consists Primarily of **terminal-based Java applications** 
 - Implements account management, balance tracking, input validation, and control logic
 - Focuses on structured program design and state handling
 
-### Cellular Outage Predictor 📡
-- Models and predicts cellular service outages based on predefined conditions
-- Emphasises logical decision-making and scenario-based simulation
-
 ### Climate Change Simulator (Processing 4) 🌍
 - Interactive climate change simulation illustrating the environmental impact of sustained car usage over time
 - Built using Processing 4 to explore graphical output and dynamic systems
