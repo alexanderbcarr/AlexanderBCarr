@@ -24,9 +24,9 @@ My current portfolio consists Primarily of **terminal-based Java applications** 
 - Emphasises logical decision-making and scenario-based simulation
 
 ### Climate Change Simulator (Processing 4) 🌍
-- Visual simulation representing climate-related variables over time
+- Interactive climate change simulation illustrating the environmental impact of sustained car usage over time
 - Built using Processing 4 to explore graphical output and dynamic systems
-- Focuses on data representation and real-time visual feedback
+- Uses dynamic visual feedback (health, ice coverage, colour changes) to model cause-and-effect relationships
 
 ## Current Focus 🚧
 
