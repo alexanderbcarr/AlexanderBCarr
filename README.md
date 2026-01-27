@@ -10,10 +10,8 @@ My current portfolio consists Primarily of **terminal-based Java applications** 
 - Python
 - C
 - SQL
-
-**Academic / Supporting**
 - Prolog
-- Processing 4
+
 
 ## Portfolio Projects 📂
 
