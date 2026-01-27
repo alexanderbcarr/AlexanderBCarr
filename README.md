@@ -5,7 +5,6 @@ Computer Science & Software Engineering Student. Focused on building practical, 
 My current portfolio consists Primarily of **terminal-based Java applications** and **cellular outage prediction project**, focusing on control flow, state management, and translating real-world concepts into working programs.
 
 ### Programming Languages 🖥
-**Primary**
 - Java
 - Python
 - C
